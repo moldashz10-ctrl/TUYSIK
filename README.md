@@ -84,4 +84,4 @@ Category: Hardware Control
 
 ## Origin
 
-Developed in Taraz, Kazakhstan.
+Developed in Taraz, Zhambyl, Kazakhstan.
